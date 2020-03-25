@@ -3,6 +3,7 @@
 Welcome to the Logikus wiki!
 
 ## Ideas
+* Labels and images.
 * Multi-Line connections.
 * Save/Load program.
 * Script (testing).
