@@ -1,4 +1,4 @@
-# Logikus Emulator
+# JLogikus
 
 Welcome to the Logikus Emulator wiki!
 
@@ -9,5 +9,5 @@ Welcome to the Logikus Emulator wiki!
 * Script (testing).
 
 ## Links
-* [Main Page](https://CHeuberger.github.io/Logikus/)
+* [Main Page](https://CHeuberger.github.io/JLogikus/)
 * [Kosmos-Logikus](https://de.wikipedia.org/wiki/Logikus) - Wikipedia (German).
