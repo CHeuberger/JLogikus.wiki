@@ -1,6 +1,6 @@
 # Logikus Emulator
 
-Welcome to the Logikus wiki!
+Welcome to the Logikus Emulator wiki!
 
 ## Ideas
 * Labels and images.
