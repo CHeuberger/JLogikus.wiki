@@ -9,5 +9,5 @@ Welcome to the Logikus Emulator wiki!
 * Script (testing).
 
 ## Links
-* [Project](https://CHeuberger.github.io/Logikus/)
+* [Main Page](https://CHeuberger.github.io/Logikus/)
 * [Kosmos-Logikus](https://de.wikipedia.org/wiki/Logikus) - Wikipedia (German).
