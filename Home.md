@@ -5,7 +5,6 @@ Welcome to the Logikus Emulator wiki!
 ## Ideas
 * Labels and images.
 * Multi-Line connections.
-* Save/Load program (text, xml, yaml?).
 * Script (testing).
 
 ## Links
