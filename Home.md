@@ -3,7 +3,7 @@
 Welcome to the Logikus Emulator wiki!
 
 ## Ideas
-* Labels and images.
+* Images.
 * Multi-Line connections.
 * Script (testing).
 
