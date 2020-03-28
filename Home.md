@@ -3,8 +3,6 @@
 Welcome to the Logikus Emulator wiki!
 
 ## Ideas
-* Images.
-* Multi-Line connections.
 * Script (testing).
 
 ## Links
